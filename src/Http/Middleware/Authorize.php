@@ -1,9 +1,9 @@
 <?php
 
-namespace Itsmejoshua\Novaspatiepermissions\Http\Middleware;
+namespace ShopgenieDev\Novaspatiepermissions\Http\Middleware;
 
 use Laravel\Nova\Nova;
-use Itsmejoshua\Novaspatiepermissions\Novaspatiepermissions;
+use ShopgenieDev\Novaspatiepermissions\Novaspatiepermissions;
 
 class Authorize
 {

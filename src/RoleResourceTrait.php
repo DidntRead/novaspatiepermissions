@@ -1,6 +1,6 @@
 <?php
 
-namespace Itsmejoshua\Novaspatiepermissions;
+namespace ShopgenieDev\Novaspatiepermissions;
 
 use Laravel\Nova\Nova;
 use Laravel\Nova\Fields\ID;
